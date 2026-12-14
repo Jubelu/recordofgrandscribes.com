@@ -1,0 +1,700 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Tam Triều Bắc Minh Hội Biên — nguyên văn Hán văn và bản dịch tiếng Việt.">
+    <title>Cựu Đường Thư | Cổ Sử Thư Các</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Ma+Shan+Zheng&family=Noto+Serif+SC:wght@400;500;600&family=Crimson+Pro:wght@400;500;600&display=swap" rel="stylesheet">
+    <style>
+    :root {
+        --green: #315b49;
+        --deep: #243c32;
+        --gold: #b18b52;
+        --paper: #f8f6f0;
+        --ink: #343a34;
+        --muted: #77796f;
+        --line: #e4ddcf;
+        --white: #fffefa;
+        --red: #8a493d;
+        --shadow: 0 10px 30px rgba(36, 60, 50, .08);
+    }
+
+    * {
+        box-sizing: border-box
+    }
+
+    html {
+        scroll-behavior: smooth
+    }
+
+    body {
+        margin: 0;
+        background: var(--paper);
+        color: var(--ink);
+        font-family: "Crimson Pro", Georgia, serif;
+        font-size: 19px;
+        line-height: 1.75
+    }
+
+    a {
+        color: inherit
+    }
+
+    .site-header {
+        background: var(--deep);
+        color: #f8f4e9;
+        border-bottom: 3px solid var(--gold)
+    }
+
+    .nav {
+        max-width: 1180px;
+        margin: auto;
+        padding: 15px 24px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 18px
+    }
+
+    .brand {
+        font-family: Georgia, serif;
+        font-size: 17px;
+        letter-spacing: 2px;
+        text-transform: uppercase;
+        color: #e4d1a7;
+        text-decoration: none
+    }
+
+    .nav-link {
+        font-family: Arial, sans-serif;
+        font-size: 13px;
+        letter-spacing: .5px;
+        text-decoration: none;
+        color: #f6f0e4;
+        border: 1px solid rgba(255, 255, 255, .25);
+        padding: 8px 14px;
+        border-radius: 3px
+    }
+
+    .nav-link:hover {
+        background: rgba(255, 255, 255, .1)
+    }
+
+    .hero {
+        position: relative;
+        min-height: 300px;
+        display: grid;
+        place-items: center;
+        text-align: center;
+        padding: 55px 20px;
+        background: linear-gradient(rgba(25, 44, 35, .76), rgba(25, 44, 35, .78)), url("Truong_An.png") center/cover no-repeat
+    }
+
+    .hero:after {
+        content: "";
+        position: absolute;
+        inset: 14px;
+        border: 1px solid rgba(224, 198, 144, .45);
+        pointer-events: none
+    }
+
+    .hero-inner {
+        position: relative;
+        z-index: 1;
+        max-width: 900px
+    }
+
+    .kicker {
+        font-family: Arial, sans-serif;
+        text-transform: uppercase;
+        letter-spacing: 4px;
+        font-size: 11px;
+        color: #ddc48f;
+        margin-bottom: 14px
+    }
+
+    .hero h1 {
+        font-family: "Ma Shan Zheng", "Noto Serif SC", serif;
+        font-weight: 400;
+        font-size: clamp(43px, 7vw, 76px);
+        line-height: 1.2;
+        color: #e0c690;
+        margin: 0;
+        text-shadow: 0 3px 12px #0008
+    }
+
+    .hero p {
+        font-size: 20px;
+        color: #f4eee2;
+        margin: 13px 0 0
+    }
+
+    .hero-meta {
+        display: flex;
+        justify-content: center;
+        gap: 10px 24px;
+        flex-wrap: wrap;
+        margin-top: 22px;
+        color: #e8dfce;
+        font: 12px Arial, sans-serif;
+        letter-spacing: 1px
+    }
+
+    .hero-meta span:before {
+        content: "✦";
+        color: var(--gold);
+        margin-right: 8px
+    }
+
+    main {
+        max-width: 1180px;
+        margin: 0 auto;
+        padding: 38px 24px 80px
+    }
+
+    .intro {
+        background: var(--white);
+        border: 1px solid var(--line);
+        border-left: 4px solid var(--gold);
+        padding: 19px 23px;
+        margin-bottom: 25px;
+        box-shadow: var(--shadow)
+    }
+
+    .intro h2 {
+        font-size: 24px;
+        font-weight: 600;
+        color: var(--deep);
+        margin: 0 0 5px
+    }
+
+    .intro p {
+        margin: 0;
+        color: #66685f;
+        font-size: 17px
+    }
+
+    .toolbar {
+        display: flex;
+        gap: 12px;
+        align-items: center;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        margin: 22px 0
+    }
+
+    .search-wrap {
+        position: relative;
+        flex: 1;
+        min-width: 230px
+    }
+
+    .search-wrap input {
+        width: 100%;
+        padding: 13px 16px 13px 42px;
+        border: 1px solid #d8d0c1;
+        border-radius: 3px;
+        background: #fffefa;
+        color: var(--ink);
+        font: 16px Arial, sans-serif;
+        outline: none
+    }
+
+    .search-wrap input:focus {
+        border-color: var(--green);
+        box-shadow: 0 0 0 3px #315b4918
+    }
+
+    .search-wrap:before {
+        content: "⌕";
+        position: absolute;
+        left: 15px;
+        top: 3px;
+        font-size: 27px;
+        color: var(--gold)
+    }
+
+    .toolbar-note {
+        font: 12px Arial, sans-serif;
+        letter-spacing: .5px;
+        color: var(--muted)
+    }/* Original source table is retained; its presentation is rebuilt as reading cards. */
+
+    body > table, main table {
+        width: 100%;
+        border-collapse: separate;
+        border-spacing: 0 17px;
+        table-layout: auto
+    }
+
+    main table tr {
+        display: block;
+        margin: 0 0 18px;
+        background: var(--white);
+        border: 1px solid var(--line);
+        border-radius: 4px;
+        overflow: visible;
+        box-shadow: var(--shadow)
+    }
+
+    main table td, main table th {
+        display: block;
+        width: 100% !important;
+        padding: 23px 27px;
+        background: transparent !important;
+        vertical-align: top;
+        font-family: "Crimson Pro", Georgia, serif;
+        font-size: 19px;
+        color: var(--ink);
+        overflow-wrap: anywhere
+    }
+
+    main table td:first-child {
+        border-radius: 4px
+    }
+
+main table tr:first-child td {
+    padding: 14px 22px;
+    background: #8C6E30 !important;
+    color: #ffffff !important;
+    text-align: center;
+    font: 600 17px Arial, sans-serif;
+    letter-spacing: 1px
+}
+
+    main table tr:first-child + tr td {
+        padding-top: 24px
+    }
+
+    main table p {
+        margin: 10px 0;
+        text-align: justify
+    }
+
+    main details {
+        margin: 0 0 15px;
+        border: 1px solid #e4dccb;
+        border-radius: 3px;
+        background: #fbf8f0;
+        overflow: hidden
+    }
+
+    main details summary {
+        cursor: pointer;
+        list-style: none;
+        padding: 10px 15px;
+        color: var(--deep) !important;
+        font: 600 13px Arial, sans-serif;
+        letter-spacing: .7px
+    }
+
+    main details summary::-webkit-details-marker {
+        display: none
+    }
+
+    main details summary:before {
+        content: "＋";
+        display: inline-block;
+        color: var(--gold);
+        font-size: 16px;
+        margin-right: 9px
+    }
+
+    main details[open] summary:before {
+        content: "−"
+    }
+
+    main details > div {
+        margin: 0 !important;
+        padding: 17px 19px !important;
+        border: 0 !important;
+        border-top: 1px solid #e4dccb !important;
+        background: #f0eadc !important;
+        color: #343a34 !important;
+        font-family: "Noto Serif SC", "Times New Roman", serif;
+        font-size: 17px;
+        line-height: 2;
+        white-space: normal;
+        overflow-wrap: anywhere
+            
+    }
+
+        main details > div.light-green {
+    background: #E6EEDC !important;
+}
+        
+    main td > div:not(details div) {
+        padding: 15px 18px !important;
+        border-left: 3px solid #9eaa80;
+        background: #f1f3e9 !important;
+        color: #343a34 !important;
+        margin-top: 12px
+    }
+
+    main td > div b {
+        color: var(--deep)
+    }
+
+    main table tr[hidden] {
+        display: none
+    }
+
+    .no-results {
+        display: none;
+        padding: 24px;
+        text-align: center;
+        color: var(--muted);
+        background: #fffefa;
+        border: 1px dashed var(--line)
+    }
+
+    footer {
+        background: var(--deep);
+        color: #d9d1c2;
+        text-align: center;
+        padding: 25px 15px;
+        font: 12px Arial, sans-serif;
+        letter-spacing: 1px
+    }
+
+    @media (max-width: 700px) {
+        body {
+            font-size:17px
+        }
+
+        .nav {
+            padding:13px 16px
+        }
+
+        .hero {
+            min-height: 230px;
+            padding:42px 18px
+        }
+
+        .hero p {
+            font-size: 17px
+        }
+
+        main {
+            padding:25px 13px 55px
+        }
+
+        .intro {
+            padding:16px
+        }
+
+        .intro h2 {
+            font-size: 21px
+        }
+
+        main table td, main table th {
+            padding: 17px 15px;
+            font-size: 17px
+        }
+
+        main details > div {
+            padding: 13px !important;
+            font-size: 15px;
+            line-height: 1.9
+        }
+    }
+        
+    
+    /* Restrict ordinary text selection without changing the page layout. */
+    body, body * {
+        -webkit-user-select: none;
+        user-select: none;
+        -webkit-touch-callout: none;
+    }
+    input, textarea, select, [contenteditable="true"] {
+        -webkit-user-select: text;
+        user-select: text;
+        -webkit-touch-callout: default;
+    }
+    main details > div.historical-note {
+        background-color: #BFDBD1 !important;
+        color: #243C32 !important;
+        font-family: "Noto Serif SC", serif;
+        font-size: 16px;
+        line-height: 1.8;
+        padding: 15px 20px !important;
+        border-radius: 5px;
+        border-left: 4px solid #315B49 !important;
+}
+
+main details > div.historical-note p {
+    color: #243C32 !important;
+}
+    </style>
+</head>
+<body>
+    <header class="site-header">
+        <nav class="nav">
+            <a class="brand" href="index.html">Cổ Sử Thư Các</a>
+            <a class="nav-link" href="index.html">← Về thư viện</a>
+        </nav>
+    </header>
+    <section class="hero">
+        <div class="hero-inner">
+            <div class="kicker">Tư liệu lịch sử · Đường</div>
+            <h1>舊唐書</h1>
+            <p>Cựu Đường Thư</p>
+            <div class="hero-meta">
+                <span>Hán văn &amp; Việt dịch</span>
+                <span>Tư liệu thời Tống</span>
+                <span>Khảo cứu sử liệu</span>
+            </div>
+        </div>
+    </section>
+    <main>
+        <section class="intro">
+            <h2>Cựu Đường Thư</h2>
+            <p>Nguyên văn Hán văn được đặt trong mục có thể mở rộng; phần văn bản tiếng Việt được trình bày ngay bên dưới để tiện đối chiếu và đọc liên tục.</p>
+        </section>
+        <div class="toolbar">
+            <div class="search-wrap">
+                <input id="searchInput" type="search" placeholder="Tìm trong nguyên văn hoặc bản dịch..." aria-label="Tìm nội dung">
+            </div>
+            <div class="toolbar-note" id="resultCount">Đang hiển thị toàn bộ tư liệu</div>
+        </div>
+        <div class="no-results" id="noResults">Không tìm thấy đoạn tư liệu phù hợp.</div>
+        <section id="sourceContent">
+            <table>
+                <tr>
+                    <td align="center" class="dropdown-td" style="cursor: pointer; background-color: #8C6E30; color: white;">
+                        <b>Cựu Đường Thư</b>
+                    </td>
+                </tr>
+                <td>
+                    <details>
+                        <summary style="color: black" ;>Nguyên văn</summary>
+                        <div style="color: black; background-color: #D4C1A1;">    高祖神堯大聖大光孝皇帝，姓李氏，諱淵。其先隴西狄道人，凉武昭王暠七代孫也。暠生歆，歆生重耳，仕魏為弘農太守。重耳生熙，為金門鎮將，領豪傑鎮武川，因家焉。儀鳳中，追尊宣皇帝。熙生天錫，仕魏為幢主。大統中，贈司空。儀鳳中，追尊光皇帝。皇祖諱虎，後魏左僕射，封隴西郡公，與周文帝及太保李弼、大司馬獨孤信等以功參佐命，當時稱為「八柱國家」，仍賜姓大野氏。周受禪，追封唐國公，謚曰襄。至隋文帝作相，還復本姓。武德初，追尊景皇帝，廟號太祖，陵曰永康。皇考諱昞，周安州總管、柱國大將軍，襲唐國公，謚曰仁。武德初，追尊元皇帝，廟號世祖，陵曰興寧。起政和七年七月四日庚寅盡政和八年四月二十七日己卯
+                        政和七年，秋七月四日庚寅，登州守臣王師中奏，有遼人 —— 薊州漢兒髙藥師、僧即榮等，以舟浮海至文登縣，詔師中募人同往，探問以聞。</div>
+                    </details>
+
+                    Cao Tổ Thần Nghiêu Đại Thánh Đại Quang Hiếu Hoàng đế, húy Uyên, họ Lý. Tổ tiên đế vốn người huyện Địch Đạo, quận Lũng Tây, là hậu duệ đời thứ bảy của Lương Vũ Chiêu vương Lý Hạo. Lý Hạo sinh Lý Hâm; Lý Hâm sinh Lý Trọng Nhĩ. Trọng Nhĩ làm quan nhà Bắc Ngụy, giữ chức Thái thú quận Hoằng Nông. Trọng Nhĩ sinh Lý Hy, làm Kim Môn trấn tướng, thống lĩnh hào kiệt trấn giữ Vũ Xuyên, nhân đó định cư tại đây. Giữa niên hiệu Nghi Phượng, triều đình truy tôn Hy làm Tuyên Hoàng đế. Lý Hy sinh Lý Thiên Tứ, làm quan nhà Bắc Ngụy, giữ chức Đổng chủ. Đến niên hiệu Đại Thống, được truy tặng chức Tư Không. Đến niên hiệu Nghi Phượng, triều đình truy tôn Thiên Tứ làm Quang Hoàng đế. Hoàng tổ húy là Hổ, làm Tả Bộc xạ nhà Hậu Ngụy, được phong tước Lũng Tây quận công. Đế cùng Chu Văn đế, Thái bảo Lý Bật, Đại tư mã Độc Cô Tín và những người khác lập công phò tá nghiệp đế, góp phần dựng nên cơ nghiệp nhà Chu. Đương thời, các gia tộc ấy được xưng là Bát Trụ Quốc gia. Sau đó, đế được ban họ Đại Dã. Khi nhà Chu tiếp nhận thiên mệnh, đế được truy phong tước Đường quốc công, thụy hiệu là Tương. Đến khi Tùy Văn đế phụ chính, họ cũ được khôi phục. Đầu niên hiệu Vũ Đức, triều Đường truy tôn đế làm Cảnh Hoàng đế, miếu hiệu Thái Tổ, lăng hiệu Vĩnh Khang. Hoàng khảo húy là Bỉnh, làm An Châu tổng quản, Trụ quốc đại tướng quân nhà Chu, tập tước Đường quốc công, thụy hiệu là Nhân. Đầu niên hiệu Vũ Đức, được truy tôn làm Nguyên Hoàng đế, miếu hiệu Thế Tổ, lăng hiệu Hưng Ninh.
+                        
+                </td>
+                </tr>
+                <tr>
+                    <td>
+                        <details>
+                            <summary style="color: black;">Nguyên văn</summary>
+                            <div style="color: black; background-color: #D4C1A1;">  
+                            高祖以周天和元年生於長安，七歲襲唐國公。及長，倜儻豁達，任性真率，寬仁容眾，無貴賤咸得其歡心。隋受禪，補千牛備身。文帝獨孤皇后，即高祖從母也，由是特見親愛，累轉譙、隴、岐三州刺史。有史世良者，善相人，謂高祖曰：「公骨法非常，必為人主，願自愛，勿忘鄙言。」高祖頗以自負。大業初，為滎陽、樓煩二郡太守，徵為殿內少監。九年，遷衛尉少卿。遼東之役，督運於懷遠鎮。及楊玄感反，詔高祖馳驛鎮弘化郡，兼知關右諸軍事。高祖歷試中外，素樹恩德，及是結納豪傑，眾多款附。時煬帝多所猜忌，人懷疑懼。會有詔徵高祖詣行在所，遇疾未謁。時甥王氏在後宮，帝問曰：「汝舅何遲？」王氏以疾對，帝曰：「可得死否？」高祖聞之益懼，因縱酒沉湎，納賄以混其跡焉。十一年，煬帝幸汾陽宮，命高祖往山西、河東黜陟討捕。師次龍門，賊帥毋端兒帥眾數千薄於城下。高祖從十餘騎擊之，所射七十發，皆應弦而倒，賊乃大潰。十二年，遷右驍衛將軍</div>
+                        </details>
+
+                        Cao Tổ vào năm Thiên Hòa thứ nhất đời nhà Chu tại Trường An. Bảy tuổi tập tước Đường quốc công. Đến khi trưởng thành, đế là người phóng khoáng, rộng rãi, tính tình chân thành, hành xử tự nhiên; lại khoan hậu nhân từ, có lòng dung chúng, bất luận sang hèn, đều được đế thu phục lòng người. Khi nhà Tùy tiếp nhận thiên mệnh, đế được bổ làm Thiên Ngưu bị thân. Độc Cô hoàng hậu, hoàng hậu của Tùy Văn đế, vốn là dì của Cao Tổ, bởi vậy đế đặc biệt được hoàng thất yêu mến, thân cận. Trải qua nhiều lần thăng chuyển, đế lần lượt giữ chức Thứ sử ba châu: Tiếu, Lũng và Kỳ.Bấy giờ có người tên Sử Thế Lương, giỏi thuật xem tướng, nói với Cao Tổ rằng:“Cốt cách và tướng mạo của công khác thường, ắt sẽ làm bậc nhân chủ. Mong công hãy tự biết quý đế được bổ làm Thái thú hai quận Huỳnh Dương và Lâu Phiền, sau được triệu về giữ chức Điện nội thiếu giám. Năm thứ chín, đế thăng làm Vệ úy thiếu khanh. Trong chiến dịch Liêu Đông, đế được giao đốc thúc việc vận chuyển quân lương tại trấn Hoài Viễn. Đến khi Dương Huyền Cảm nổi loạn, triều đình hạ chiếu lệnh Cao Tổ lập tức phi trạm đến trấn giữ quận Hoằng Hóa, kiêm quản mọi việc quân sự tại vùng Quan Hữu. Trải qua nhiều năm thử thách trong ngoài triều đình, Cao Tổ vốn đã gây dựng được ân đức và uy tín. Đến lúc này, đế càng ra sức kết giao, thu phục hào kiệt, khiến nhiều người hết lòng quy phục. Bấy giờ, Tùy Dạng đế thường sinh lòng nghi kỵ, khiến lòng người ai nấy đều bất an, nghi sợ. Vừa hay, triều đình có chiếu triệu Cao Tổ đến hành tại yết kiến. Nhưng vì lâm bệnh, đế chưa thể vào chầu.Khi ấy, người cháu gái họ Vương của đế đang ở trong hậu cung. Hoàng đế hỏi nàng: “Vì sao cậu ngươi đến muộn vậy?” Vương thị đáp rằng đế đang mắc bệnh. Hoàng đế bèn hỏi: “Liệu có chết được không?” Cao Tổ nghe chuyện, trong lòng càng thêm kinh hãi. Từ đó, đế buông mình vào rượu chè, ngày đêm say đắm, lại nhận tiền đút lót để ẩn giấu mình.Trước đó, Chính Hoà nguyên niên, triều đình sai Đồng Quán và phó Trịnh Sung Văn, phụng sứ người Liêu, có kẻ tên Mã Trực, lén gặp Đồng Quán bên đường. Trực, người Hoắc Hoài Yên Kinh, biết sơ sài sách truyện, có tài ăn nói, có thể làm văn, giỏi muu kế, thấy Khiết Đan bị Nữ Chân xâm lấn tàn bạo, mối hoạn biên cương ngày càng sâu, giặc cướp nổi như ong, biết Khiết Đan tất vong quốc, bèn âm mưu quy Hán, đem chuyện biên sự nói với Đồng Quán. Bấy giờ Đồng Quán phụng mật chỉ, đi sứ dò la nước ấy, cho nên ước hẹn hắn quay lại. Trực mấy lần dâng tấu thư, hoàng thượng mừng, tặng Trực họ Lý, tên Lương Tự. Sái Kinh, Đồng Quán cật lực tán đồng để mưu đồ lấy Yên. Lúc ấy. Tiết Tự Xương, Hoà Sân, Hầu Ích, đoán triều đình có ý lấy U Kế, đều đón ý phụ hoà, đề xướng việc phương Bắc. Hoà Sân, tri châu Hùng Châu, do hối lộ hậu hĩnh được kết nạp, hào kiệt kiệt kẻ sỹ Sóc Phương phần nhiều quy phụ Sân, đem “Thụ Yên Sơn đồ” đến dâng cho Sân. Lại có Trung Sơn thủ Trương Cảo, Cao Dương quan An phủ sứ Ngô Giới, cũng hiến kế kiến nghị Yên Vân có thể lấy. Hà Đông Kinh lược Tiết Tự Xương nhận được điệp báo cửa gián điệp Hà Sóc, thường trau chút tấu thư nhằm đón ý trong cấm đình, mỗi lần trả lời bệ hạ, luận đến việc phương bắc, đều xin hưng sư. Tự Xương lại uỷ sai Đại Châu An phủ [sứ] Vương Cơ thăm dò tin tức người Liêu, trình bày kế sách công thủ. Bấy giờ Vũ, Ứng các châu nhiều lần đến nội phụ, Cơ đều tiếp và thâu nạp. Lại có Vương Sư Trung dẫn cả nhà hớn hở đến Đại Châu, hoàng thượng chiếu lệnh Sư Trung làm tri Đăng Châu, để thăm hỏi sự tình, nhưng chưa phát chiếu đi. Bấy giờ năm này Đăng Châu tấu có hai chiến thuyền của người Liêu, bị gió thổi dạt vào đảo Đà Ky của ta, có Cao Dược Sư, Tào Hiếu Tài cùng Tăng Tức Vinh soái lĩnh thân thuộc già trẻ hai trăm người, do tránh loạn mà muốn tới Cao Ly, bị gió thổi đến châu này, đều nói người Liêu tự lúc loạn Bột Hải, do bị Nữ Chân xâm lăng tàn bạo, quân mã Nữ Chân với người Liêu tranh chiến nhiều năm, đất tranh đoạt đã vượt quá phía tây sông Liêu, nay bờ biển trở về bắc, từ Kế châu đến Hưng Thẩm Đồng Hàm các châu, đều thuộc Nữ Chân. Đăng Châu thủ Vương Sư Trung đều lấy việc ấy tâu lên, hoàng thượng mệnh Trung sứ áp chỉ Sái Kinh, lệnh cùng Đồng Quán bàn nghị. Kinh, Quán đều tấu như nhau: "Nước ta ban đầu, Nữ Chân thường phụng cống, mà Thái Tông hoàng đế nhiều lân mua ngựa Nữ Chân, về sau mới hết. Nay không gì bằng giáng chiếu, Theo việc cũ, lấy danh nghĩa mua ngựa, sai người hỏi han sự thể thực hư ra sao. Hoàng thượng cho là phải, chiếu Đăng Châu thủ thần Vương Sư Trung mộ người cùng Cao Dược Sư đi mua ngựa, chiếu đi biển đến do thám. Về sau thông hảo Nữ Chân, nghị khởi binh tương ứng, giáo công diệt Liêu, quốc gia hoạn nạn tai biến, tự đó mà bắt đầu.
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>
+                        <details>
+                            <summary style="color: black;">Nguyên văn</summary>
+                           <div style="color: black; background-color: #D4C1A1;"> 
+                            十三年，為太原留守，郡丞王威、武牙郎將高君雅為副。群賊蜂起，江都阻絕，太宗與晉陽令劉文靜首謀，勸舉義兵。俄而馬邑校尉劉武周據汾陽宮舉兵反，太宗與王威、高君雅將集兵討之。高祖乃命太宗與劉文靜及門下客長孫順德、劉弘基各募兵，旬日間眾且一萬，密遣使召世子建成及元吉於河東。威、君雅見兵大集，恐高祖為變，相與疑懼，請高祖祈雨於晉祠，將為不利。晉陽鄉長劉世龍知之，以告高祖，高祖陰為之備。</div>
+                        </details>
+                        
+                             Năm thứ mười ba, Cao Tổ được bổ làm Thái Nguyên lưu thủ, lấy Quận thừa Vương Uy và Vũ nha lang tướng Cao Quân Nhã làm phó tá. Bấy giờ, quần tặc nổi lên như ong, đường đến Giang Đô bị cắt đứt. Thái Tông cùng Lưu Văn Tĩnh, lệnh doãn Tấn Dương, chủ mưu, khuyên Cao Tổ khởi binh nghĩa. Không lâu sau, Hiệu úy Mã Ấp là Lưu Vũ Chu chiếm cứ Phần Dương cung, khởi binh làm phản. Thái Tông cùng Vương Uy và Cao Quân Nhã định tập binh thảo phạt chúng. Cao Tổ bèn sai Thái Tông, Lưu Văn Tĩnh cùng các môn khách dưới trướng là Trưởng Tôn Thuận Đức và Lưu Hoằng Cơ chia nhau chiêu mộ binh sĩ. Chỉ trong vòng mười ngày, số quân đã lên đến gần một vạn người. Đồng thời, ngài bí mật sai sứ giả triệu thế tử Kiến Thành và Nguyên Cát trở về từ Hà Đông. Vương Uy và Cao Quân Nhã thấy binh mã tập hợp càng đông, lo sợ Cao Tổ có ý làm phản, bèn sinh lòng nghi kỵ và bất an. Hai người lấy cớ mời Cao Tổ đến Tấn Từ cầu mưa, sắp ra tay làm điều bất lợi. May thay, Lưu Thế Long, hương trưởng đất Tấn Dương, biết được âm mưu ấy, liền báo cho Cao Tổ. Cao Tổ âm thầm chuẩn bị để đối phó.
+                       
+                    </td>
+
+                <tr>
+                    <td>
+                        <details>
+                            <summary style="color: black;">Nguyên văn</summary>
+                             <div style="color: black; background-color: #D4C1A1;;"> 
+                                <p>五月甲子，高祖與威、君雅視事，太宗密嚴兵於外，以備非常。遣開陽府司馬劉政會告威等謀反，即斬之以徇，遂起義兵。甲戌，遣劉文靜使於突厥始畢可汗，令率兵相應。六月甲申，命太宗將兵徇西河，下之。癸巳，建大將軍府，並置三軍，分為左右：以世子建成為隴西公、左領大都督，左統軍隸焉；太宗為燉煌公、右領大都督，右統軍隸焉。裴寂為大將軍府長史，劉文靜為司馬，石艾縣長殷開山為掾，劉政會為屬，長孫順德、劉弘基、竇琮等分為左右統軍。開倉庫以賑窮乏，遠近響應。秋七月壬子，高祖率兵西圖關中，以元吉為鎮北將軍、太原留守。癸丑，發自太原，有兵三萬。丙辰，師次靈石縣，營於賈胡堡。隋武牙郎將宋老生屯霍邑以拒義師。會霖雨積旬，饋運不給，高祖命旋師，太宗切諫乃止。有白衣老父詣軍門曰：「余為霍山神使謁唐皇帝曰：『八月雨止，路出霍邑東南，吾當濟師。』高祖曰：「此神不欺趙無恤，豈負我哉！」八月辛巳，高祖引師趨霍邑，斬宋老生，平霍邑。丙戌，進下臨汾郡及絳郡。癸巳，至龍門，突厥始畢可汗遣康稍利率兵五百人、馬二千匹，與劉文靜會於麾下。隋驍衛大將軍屈突通鎮河東，津梁斷絕，關中向義者頗以為阻。河東水濱居人，競進舟楫，不謀而至，前後數百人。</p>
+                            </div>
+                        </details>
+                        
+                            <p>Tháng Năm, ngày Giáp Tý, Cao Tổ cùng Vương Uy và Cao Quân Nhã xem xét chính sự. Thái Tông bố trí binh mã nghiêm mật ở ngoài để phòng bị biến cố. Thái Tộng sai Tư mã phủ Khai Dương là Lưu Chính Hội tố cáo Vương Uy và Cao Quân Nhã mưu phản, rồi lập tức đem hai người chém đầu, bêu thủ cấp trước quân chúng, rồi dấy binh khởi nghĩa. Ngày Giáp Tuất, sai Lưu Văn Tĩnh đi sứ yết kiến Đột Quyết Khả hãn Thủy Tất, đề nghị xuất binh phối hợp. Tháng Sáu, ngày Giáp Thân, ngài sai Thái Tông thống lĩnh quân đội tiến đánh Tây Hà, công hạ quận này. Ngày Quý Tỵ, lập Đại tướng quân phủ, rồi đặt ba quân, chia làm hai cánh tả hữu. Phong thế tử Kiến Thành làm Lũng Tây công, Tả lĩnh đại đô đốc, thống lĩnh quân Tả; phong Thái Tông làm Đôn Hoàng công, Hữu lĩnh đại đô đốc, Hữu thống quân đều giao cho Thái Tông. Bùi Tịch giữ chức Trưởng sử Đại tướng quân phủ, Lưu Văn Tĩnh làm Tư mã, huyện lệnh huyện Thạch Ngải là Ân Khai Sơn làm Duyện, Lưu Chính Hội làm Thuộc. Trưởng Tôn Thuận Đức, Lưu Hoằng Cơ, Đậu Tông cùng những người khác được phân bổ làm Tả, Hữu thống quân. Mở kho lẫm để cứu tế những người cùng khốn thiếu thốn. Người ở gần cũng như xa đều hưởng ứng. Mùa thu, tháng Bảy, ngày Nhâm Tý, Cao Tổ soái lĩnh đại quân tiến về phía tây, mưu chiếm Quan Trung; sai Nguyên Cát làm Trấn Bắc tướng quân, lưu lại trấn giữ Thái Nguyên. Ngày Quý Sửu, đại quân khởi hành từ Thái Nguyên, quân số lên đến ba vạn. Ngày Bính Thìn, quân đến huyện Linh Thạch, đóng trại tại Giả Hồ bảo. Vũ nha lang tướng nhà Tùy là Tống Lão Sinh đóng quân ở Hoắc Ấp để kháng cự nghĩa quân. Bấy giờ, mưa dầm liên tiếp suốt mười ngày, lương thảo không được cung ứng đầy đủ. Cao Tổ bèn ra lệnh rút quân. Thái Tông hết sức can gián, Cao Tổ mới đình chỉ việc lui binh. Có một ông lão mặc áo vải tìm đến cửa quân, nói rằng: “Ta phụng mệnh Sơn thần Hoắc Sơn đến bái yết Đường Hoàng đế, xin truyền lời rằng: ‘Đến tháng Tám, mưa sẽ tạnh; đường tiến quân sẽ mở ở phía đông nam Hoắc Ấp. Ta đương sẽ giúp sức cho đại quân.’” Cao Tổ nói: “Thần núi ấy còn chẳng phụ lòng Triệu Vô Tuất, lẽ nào lại phụ ta?” Tháng Tám, ngày Tân Tỵ, Cao Tổ dẫn quân tiến gấp đến Hoắc Ấp, chém chết Tống Lão Sinh, bình định được Hoắc Ấp. Ngày Bính Tuất, tiến hạ quận Lâm Phần và quận Giáng. Ngày Quý Tỵ, quân đến Long Môn. Đột Quyết Khả hãn Thủy Tất sai Khang Sảo Lợi dẫn năm trăm quân cùng hai nghìn con ngựa đến hội quân với Lưu Văn Tĩnh dưới trướng Cao Tổ. Bấy giờ, Vũ vệ đại tướng quân nhà Tùy là Khuất Đột Thông trấn giữ Hà Đông, các bến đò và cầu đường đều bị cắt đứt. Những người ở Quan Trung có lòng hướng về nghĩa quân vì thế bị cản trở. Thế nhưng, cư dân sống dọc bờ sông Hà Đông đua nhau đem thuyền bè đến giúp quân, chẳng cần hẹn trước mà lần lượt kéo tới, trước sau có đến mấy trăm người.</p>
+                        
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>
+                        <details>
+                            <summary style="color: black;">Nguyên văn</summary>
+                            <div style="color: black; background-color: #D4C1A1;;">  
+                            九月壬寅，馮翊賊帥孫華、土門賊帥白玄度各率其眾送款，並具舟楫以待義師。高祖令華與統軍王長諧、劉弘基引兵渡河。屈突通遣其武牙郎將桑顯和率眾數千，夜襲長諧，義師不利。太宗以游騎數百掩其後，顯和潰散，義軍復振。丙辰，馮翊太守蕭造以郡來降。戊午，高祖親率眾圍河東，屈突通自守不出，乃命攻城，不利而還。文武將吏請高祖領太尉，加置僚佐，從之。華陰令李孝常以永豐倉來降。庚申，高祖率軍濟河，舍於長春宮。三秦士庶至者日以千數，高祖禮之，咸過所望，人皆喜悅。丙寅，遣隴西公建成、司馬劉文靜屯兵永豐倉，兼守潼關，以備他盜。太宗率劉弘基、長孫順德等前後數萬人，自渭北徇三輔，所至皆下。高祖從父弟神通起兵鄠縣，柴氏婦舉兵於司竹，至是並與太宗會。郿縣賊帥丘師利、李仲文，盩厔賊帥何潘仁等，合眾數萬來降。乙亥，命太宗自渭汭屯兵阿城，隴西公建成自新豐趣霸上。高祖率大軍自下邽西上，經煬帝行宮園苑，悉罷之，宮女放還親屬。</div>
+                        </details>
+
+                        Tháng Chín, ngày Nhâm Dần, thủ lĩnh giặc ở Phùng Dực là Tôn Hoa và ở Thổ Môn là Bạch Huyền Độ đều dẫn quân đến quy thuận, đồng thời chuẩn bị thuyền bè để đón nghĩa quân. Cao Tổ sai Tôn Hoa cùng các thống quân Vương Trường Hài và Lưu Hoằng Cơ dẫn quân vượt sông. Khuất Đột Thông sai Vũ Nha lang tướng Tang Hiển Hòa đem mấy nghìn quân, nhân đêm tối tập kích Vương Trường Hài, nghĩa quân bất lợi. Thái Tông đem mấy trăm du kỵ đánh úp phía sau quân địch. Tang Hiển Hòa tan vỡ, nghĩa quân lại phấn chấn. Ngày Bính Thìn, Tiêu Tạo, Thái thú Phùng Dực, đem cả quận quy hàng. Ngày Mậu Ngọ, Cao Tổ đích thân dẫn quân vây thành Hà Đông. Khuất Đột Thông cố thủ không ra khỏi thành. Cao Tổ bèn hạ lệnh công thành, bất lợi nên lui. Văn võ cùng tướng lại xin Cao Tổ nhận chức Thái úy và đặt thêm quan chức. Cao Tổ chấp thuận. Huyện lệnh Hoa Âm là Lý Hiếu Thường , đem kho lương Vĩnh Phong quy thuận. Ngày Canh Thân, Cao Tổ dẫn quân vượt sông, đóng tại Trường Xuân cung. Những sĩ thứ từ Tam Tần tìm đến quy phục, mỗi ngày lên đến hàng nghìn người. Cao Tổ đều lấy lễ đối đãi, đều vượt xa kỳ vọng của họ, khiến ai nấy đều vui mừng phấn khởi. Ngày Bính Dần, Cao Tổ sai Lũng Tây công Lý Kiến Thành cùng Tư mã Lưu Văn Tĩnh đóng quân tại kho lương Vĩnh Phong, đồng thời trấn giữ cửa ải Đồng Quan để đề phòng các giặc cướp khác. Thái Tông cùng Lưu Hoằng Cơ, Trưởng Tôn Thuận Đức và những người khác, dẫn trước sau đến mấy vạn quân, từ phía bắc sông Vị tiến quân đánh chiếm vùng Tam Phụ; đi đến đâu đều quy hạ được đến đấy. Em họ của Cao Tổ là Lý Thần Thông khởi binh tại huyện Hộ; người vợ họ Sài của Lý Thần Thông cũng chiêu binh khởi sự ở Tư Trúc. Đến lúc này, cùng hội quân với Thái Tông. Các thủ lĩnh giặc ở huyện Mi là Khâu Sư Lợi và Lý Trọng Văn; ở huyện Chu Chí là Hà Phan Nhân cùng những người khác, hợp binh mấy vạn người đến quy hàng. Ngày Ất Hợi, lệnh Thái Tông đóng quân tại A Thành; Lũng Tây công Lý Kiến Thành từ Tân Phong tiến gấp đến Bá Thượng. Cao Tổ soái lĩnh đại quân từ Hạ Quỳ tiến về phía tây. Trên đường đi qua các cung điện, vườn ngự uyển và hành cung của Tùy Dạng Đế, đều dẹp bỏ đi, thả cung nữ trở về đoàn tụ với thân quyến.
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <details>
+                            <summary style="color: black;">Nguyên văn</summary>
+                             <div style="color: black; background-color: #D4C1A1;;"> 
+                                <p>冬十月辛巳，至長樂宮，有眾二十萬。京師留守刑部尚書衛文昇、右翊衛將軍陰世師、京兆郡丞滑儀挾代王侑以拒義師。高祖遣使至城下，諭以匡復之意，再三皆不報。諸將固請圍城。十一月丙辰，攻拔京城。衛文昇先已病死，以陰世師、滑儀等拒義兵，並斬之。癸亥，率百僚，備法駕，立代王侑為天子，遙尊煬帝為太上皇，大赦，改元為義寧。甲子，隋帝詔加高祖假黃鉞、使持節、大都督內外諸軍事、大丞相，進封唐王，總錄萬機。以武德殿為丞相府，改教為令。以隴西公建成為唐國世子；太宗為京兆尹，改封秦公；姑臧公元吉為齊公。十二月癸未，丞相府置長史、司錄已下官僚。金城賊帥薛舉寇扶風，命太宗為元帥擊之。遣趙郡公孝恭招慰山南，所至皆下。癸巳，太宗大破薛舉之眾於扶風。屈突通自潼關奔東都，劉文靜等追擒於閿鄉，虜其眾數萬。河池太守蕭瑀以郡降。丙午，遣雲陽令詹俊、武功縣正李仲袞徇巴蜀，下之。</p>
+                            </div>
+                        </details>
+                        
+Mùa đông, tháng mười, ngày Tân Tỵ, đến Trường Lạc Cung, bấy giờ có hai mươi vạn quân. Những lưu thủ kinh sư Thượng thư Bộ Hình Vệ Văn Thăng, Hữu Dực Vệ tướng quân Âm Thế Sư và Kinh Triệu quận thừa Hoạt Nghi, ép Đại vương Dương Hựu chống lại nghĩa quân. Cao Tổ sai sứ đến dưới thành, truyền dụ ý khuông phục nhà Tuỳ, mấy lần không đáp. Chư tướng cố xin vây thành. Tháng mười một, ngày Bính Thìn, công phá kinh thành. Vệ Văn Thăng trước đó đã bệnh chết, vì Âm Thế Sư, Hoạt Nghi và những kẻ khác chống cự nghĩa quân nên đều bị chém đầu. Ngày Quý Hợi, soái lĩnh bách quan, chuẩn bị đủ xa giá, lập Đại vương Dương Hựu làm thiên tử, truy tôn từ xa Dạng Đế làm Thái thượng hoàng. Đại xá thiên hạ, đổi niên hiệu thành Nghĩa Ninh. Ngày Giáp Tý, chiếu thư của Tùy Đế gia phong Cao Tổ các chức: Giả Hoàng Việt, Sứ trì tiết, Đại đô đốc nội ngoại chư quân sự, Đại thừa tướng; tiến phong làm Đường Vương, trao quyền tổng nhiếp mọi việc triều chính. Lấy Võ Đức Điện làm phủ Thừa tướng, đổi danh xưng giáo thành lệnh. Phong Lũng Tây Công Lý Kiến Thành làm Thế tử nước Đường; bổ nhiệm Thái Tông làm Kinh Triệu doãn, đổi phong hiệu thành Tần Công; phong Cô Tang Công Lý Nguyên Cát làm Tề Công. Tháng mười hai, ngày Quý Mùi, phủ Thừa tướng đặt các chức quan từ Trưởng sử, Tư lục trở xuống. Tướng giặc ở Kim Thành là Tiết Cử đem quân xâm phạm Phù Phong. Cao Tổ sai Thái Tông làm Nguyên soái, đem quân đánh dẹp. Lại sai Triệu Quận Công Lý Hiếu Cung chiêu dụ, vỗ về các vùng Sơn Nam; quân đi đến đâu, các nơi đều quy phục. Ngày Quý Tỵ, Thái Tông đại phá quân Tiết Cử tại Phù Phong. Khất Đột Thông từ Đồng Quan chạy về Đông Đô. Lưu Văn Tĩnh cùng các tướng đuổi theo, bắt được ông ta tại Ải Hương, thu giữ mấy vạn quân dưới quyền.Thái thú Hà Trì là Tiêu Vũ đem quận quy hàng. Ngày Bính Ngọ, Cao Tổ sai Huyện lệnh Vân Dương là Chiêm Tuấn và Huyện chính Vũ Công là Lý Trọng Củng đem quân tiến đánh, chiêu dụ Ba Thục, các vùng ấy đều lần lượt quy phục.
+                        
+                <tr>
+                    <td>
+                        <details>
+                            <summary style="color: black;">Nguyên văn</summary>
+                             <div style="color: black; background-color: #D4C1A1;;"> 
+                                <p>武德元年</p>
+                                 <p>二年春正月戊辰，世子建成為撫寧大將軍、東討元帥，太宗為副，總兵七萬，徇地東都。</p>
+
+<p>二月，清河賊帥竇建德僭稱長樂王。吳興人沈法興據丹陽起兵。</p>
+
+<p>三月丙辰，右屯衛將軍宇文化及弒隋太上皇於江都宮，立秦王浩為帝，自稱大丞相。徙封太宗為趙國公。戊辰，隋帝進高祖相國，總百揆，備九錫之禮。唐國置丞相以下，立皇高祖已下四廟於長安通義里第。</p>
+
+<p>夏四月辛卯，停竹使符，頒銀菟符於諸郡。戊戌，世子建成及太宗自東都班師。
+                                 
+五月乙巳，天子詔高祖冕十有二旒，建天子旌旗，出警入蹕。王后、王女爵命之號，一遵舊典。戊午，隋帝詔曰：                                 </p>
+<div style="color: black; background-color: #DEAEA4;;"> 
+    天禍隋國，大行太上皇遇盜江都，酷甚望夷，釁深驪北。憫予小子，奄造丕愆，哀號永感，心情糜潰。仰惟荼毒，仇復靡申，形影相吊，罔知啟處。相國唐王，膺期命世，扶危拯溺，自北徂南，東征西怨。致九合於諸侯，決百勝於千里。糾率夷夏，大庇氓黎，保乂朕躬，系王是賴。德侔造化，功格蒼旻，兆庶歸心，歷數斯在，屈為人臣，載違天命。在昔虞、夏，揖讓相推，茍非重華，誰堪命禹。當今九服崩離，三靈改卜，大運去矣，請避賢路。兆謀布德，顧己莫能，私僮命駕，須歸籓國。予本代王，及予而代，天之所廢，豈其如是！庶憑稽古之聖，以誅四兇；幸值惟新之恩，預充三恪。雪冤恥於皇祖，守禋祀為孝孫，朝聞夕殞，及泉無恨。今遵故事，遜於舊邸，庶官群闢，改事唐朝。宜依前典，趨上尊號，若釋重負，感泰兼懷。假手真人，俾除醜逆，濟濟多士，明知朕意。仍敕有司，凡有表奏，皆不得以聞。
+                        </div>
+<p>遣使持節、兼太保、邢部尚書、光祿大夫、梁郡公蕭造，兼太尉、司農少卿裴之隱奉皇帝璽綬於高祖。高祖辭讓，百僚上表勸進，至於再三，乃從之。隋帝遜於舊邸。改大興殿為太極殿。</p>
+                        </div>
+                        </details>
+
+<p><b>VŨ ĐỨC NGUYÊN NIÊN</b></p>                        
+<p>Năm thứ hai, mùa xuân, tháng Giêng, ngày Mậu Thìn, Thế tử Lý Kiến Thành được phong làm Phủ Ninh Đại tướng quân, Đông thảo Nguyên soái; Thái Tông làm phó. Hai người thống lĩnh bảy vạn quân, tiến đánh và thu phục các vùng đất thuộc khu vực Đông Đô.</p>
+
+<p>Tháng Hai, thủ lĩnh giặc ở Thanh Hà là Đậu Kiến Đức tự xưng làm Trường Lạc Vương. Người Ngô Hưng là Thẩm Pháp Hưng chiếm cứ Đan Dương, khởi binh.<p>
+
+<p>Tháng Ba, ngày Bính Thìn, Hữu đồn vệ tướng quân Vũ Văn Hóa Cập giết Tùy Thái thượng hoàng tại cung Giang Đô, lập Tần Vương Dương Hạo làm hoàng đế, còn mình tự xưng Đại thừa tướng. Thái Tông được cải phong làm Triệu Quốc công. Ngày Mậu Thìn, Tuỳ đế tiến phong Cao Tổ làm Tướng quốc, đứng đầu trăm quan, chuẩn bị đầy đủ lễ Cửu tích. Nước Đường đặt các chức quan từ Thừa tướng trở xuống, lập bốn miếu thờ hoàng cao tổ (tổ bốn đời) trước tại tư dinh ở phường Thông Nghĩa, Trường An.</p>
+
+<p>Mùa hạ, tháng Tư, ngày Tân Mão, bãi bỏ phù trúc sứ, ban phát phù bạc hình thỏ cho các quận. Ngày Mậu Tuất, Thế tử Kiến Thành và Thái Tông từ Đông Đô trở về.</p>
+
+<p>Tháng Năm, ngày Ất Tỵ, thiên tử xuống chiếu cho Cao Tổ đội mũ miện có mười hai dải ngọc, dựng cờ xí thiên tử, khi ra vào thì có lệnh dẹp đường cấm xá. Tên gọi tước mệnh và danh xưng phong thưởng cho Vương hậu, Vương nữ đều nhất loạt tuân theo điển lệ cũ.</p>
+
+Ngày Mậu Ngọ, vua nhà Tùy xuống chiếu rằng:
+                        
+<div style="color: black; background-color: #D8E0AD;;"> 
+Trời giáng hoạ nước Tuỳ, Đại Hành Thái Thượng Hoàng gặp cướp Giang Đông, thảm hơn Vọng Di <b>(1)</b>; hoạ sâu hơn Ly bắc <b>(2)</b>. Thương thay thân ta tiểu tử, bỗng phạm lỗi lớn, tiếng than như cha mẹ khuất núi <b>(3)</b>, lòng dạ tan nát. Phục thù chưa thể ra tay <b>(4)</b>; bóng hình đơn côi, biết an thân nơi đâu. Tướng quốc Đường vương, <b>thụ nhận bậc cái thế</b>, cứu nguy trợ hiểm, tự bắc chí nam, đông chinh tây oán <b>(5)</b>. Đến chín lần hội chư hầu <b>(6)</b>, quyết trăm thắng ngoài nghìn dặm. Hợp thống (tập hợp thống lĩnh) Di Hoa, giang tay lớn che chở lê dân <b>(7)</b>, bảo vệ thân trẫm, vương thất cậy nhờ <b>(8)</b>. Đức sánh ngang tạo hoá, công đạt đến trời cao, chúng dân quy phục, vận số ở đấy, nếu cứ cúi mình xưng thần, thực trái thiên mệnh. Xưa thời Ngu, Hạ, chấp tay nhượng hiền, nếu không phải Trọng Hoa, ai chịu lệnh của Vũ?<b>(9)</b> Như nay chín cõi tang loạn, tam linh đổi mệnh <b>10</b>, vận lớn đã hết, xin tránh lối cho người hiền. Mưu dân bố đức, ngẫm nghĩ mình chẳng thể, riêng mệnh gia bộc cưỡi giá, nên quay về phiên quốc. Ta vốn là Đại Vương, đến ta thì đổi, trời phế bỏ đi, há sao như thế? Mong dựa bậc thông cổ chi thánh, để trừ tứ hung <b>11</b>, may gặp ân duy tân, được dự sung vào tam khắc. Rửa mối oan nhục cho hoàng tổ, lo hương khói làm hiếu tôn (cháu hiếu), sớm nghe tối chết, xuống cam tuyền cũng không hận. Nay lui về cựu phủ, quan dân chư hầu, đổi thờ Đường triều. Nên theo điển cũ, mau dâng tôn hiệu, trẫm như trút được gánh nặng, lòng vui cảm động. Mượn tay chân nhân, khiến trừ khử lũ nghịch yêu xấu xa, chúng dân hiền sỹ, biết rõ ý trẫm. Bèn sắc lệnh hữu tư, phàm có tấu chương, đều không ngự lãm.
+    <details>
+            <summary style="color: black;">Chú thích</summary>
+            <div class="historical-note">
+<p><b>(1)</b> Vọng Di là cung điện do Tần Thuỷ Hoàng xây năm 219 TCN, Sử Ký ghi rằng cung nằm gần sông Kính (涇). Sự biến Vọng Di diễn ra năm 207, khi thừa tướng Triệu Cao hợp mưu với con rể Diêm Nhạc (阎乐) ép Tần Nhị Thế, hoàng đế thứ hai nhà Tần, tự sát. Nhà Tần do vậy diệt vong.</p>
+                
+<p><b>(2)</b> Ly bắc tức phía bắc núi Ly, lăng mộ Tần Thuỷ Hoàng. Nhà Tần sụp đổ, Tây Sở bá vương Hạng Vũ chiếm cứ lăng Thuỷ Hoàng, ra lệnh quân đội cướp phá lấy binh khí trong lăng, do vậy nên có điển tích này.</p>
+                
+<p><b>(3)</b> Nguyên văn là vĩnh cảm (永感), ý chỉ cả cha và mẹ mất thì người con cảm thấy đau đớn suốt đời, nên có chữ vĩnh 永, tức lâu dài</p>
+                
+<p><b>(4)</b>Nguyên văn là 仇復靡申: phục thù chưa ra tay, chữ 申 thông với 伸. 靡 là phó từ phủ định</p>
+                
+<p><b>(5)</b>Nguyên văn là 膺期命世, từ 膺 (ưng) nghĩa là nhận lấy, thụ lấy, 期 ở đây là chờ đợi (như kỳ vọng), 命世 (mệnh thế) chỉ bậc hùng tài đại lược xuất thế. "Hán thư" có câu: 聖人不出，其間必有命世者焉 (Thánh nhân không xuất hiện, ở giữa ắt có bậc cái thế vậy.) Bậc cái thế ở đây chỉ Đường Thái Tổ </p>
+                
+<p><b>(5)</b> Nguyên văn là 東征西怨, là một thành ngữ ý nói: "Đem quân chinh phạt phương Đông, dân chúng phương Tây lại oán rằng sao không đến cứu họ trước." Thành ngữ này lấy từ "Thi Kinh - Trọng Uỷ chi cáo: "「乃葛伯仇餉，初征自葛，東征西夷怨，南征北狄怨。" (Cát Bá gây thù với người đưa lương, ban đầu chinh phạt tự nước Cát, đông chinh thì tây Di oán; nam chính thì bắc Địch oán). Tổng thể ý ở đây muốn nói Đường Thái Tổ chinh đông thì dân phía tây oán sao không đem quân cứu mình trước, đồng nghĩa với việc nơi nơi tranh nhau quy thuận triều Đường.</p>
+               
+<p><b>(6)</b>Nguyên văn 致九合於諸侯, ý chỉ điển tích Tề Hoàn Công thời Xuân thu trọng dụng Quản Trọng, chín lần hội hợp chư hầu. Sách "Luận ngữ - Hiến vấn nói: "Hoàn công chín lần hợp chư hầu, không dùng đến binh xa, là sức của Quản Trọng đấy."" 《論語．憲問》：「桓公九合諸侯，不以兵車，管仲之力也。」; "Sử ký - Quản Án liệt truyện" có ghi:"Quản Trọng được dụng rồi, dự chính ở Tề, Tề Hoàn Công có được bá vị, chín lần hợp chư hầu, một phen chỉnh đốn thiên hạ, là do mưu của Quản Trọng vậy." 《史記．管晏列傳》：「管仲既用，任政於齊，齊桓公以霸，九合諸侯，一匡天下，管仲之謀也。」</p>
+                
+<p><b>(7)</b> Nguyên văn 大庇氓黎, 庇 chỉ che chở, không có chữ tay, nay dịch thoáng ra để nghe hay hơn.</p>
+    
+<p><b>(8)</b> Nguyên văn là 系王是賴, 系王 tức 王系, chữ hệ như trong phả hệ 譜系 ý chỉ các thế hệ nhà vua, nay dịch thành tôn thất. 是賴 nghĩa là dựa vào đấy, lối đảo tân ngữ lên trước động từ.</p>
+    
+<p><b>(9)</b>Nguyên văn là 揖讓相推 (ấp nhương tương suy), "ấp nhượng" ý chỉ vái chào mà nhượng quyền cho nhau, "tương suy" ý nói suy tôn nhau làm hoàng đế. Ở đây chỉ lễ nhượng hiền thời Thượng cổ. Trọng Hoa 重華 là mỹ danh của Vũ. </p>
+                        
+<p><b>(10)</b>Nguyên văn là 三靈改卜 (tam linh cải bốc), tam linh ý chỉ trời, đất, người. 改卜 nghĩa gốc có nghĩa là bói toán, nghĩa phái sinh là chọn. Cả câu ý nói mệnh trời số đất nhân vận đã đổi.</p>
+                        
+<p><b>(11)</b>Nguyên văn là 四兇, tức bốn con hung thú theo thần thoại Trung Hoa, gồm con hỗn độn. Sách "Sử ký: Ngũ đế bản kỷ" có đoạn: Con bất tài của Đế Hồng thị (帝鴻氏), tên là Hỗn Độn (混沌); con bất tài của Thiếu Hạo thị (少皞氏), tên là Cùng Kỳ (窮奇); con bất tài của Chuyên Húc thị (顓頊氏), tên là Đào Ngột (檮杌); và con bất tài của Thượng Tấn Vân thị (上縉雲氏), tên là Thao Thiết (饕餮). (帝鴻氏（帝江）之不才子「混沌」、少皞氏之不才子「窮奇」、顓頊氏之不才子「檮杌」和上縉雲氏之不才子「饕餮」。) </p>
+                
+        </div>
+                                    </details>
+                        </div>
+<p>Rồi sai sứ cầm ấn phù, kiêm Thái bảo, Hình bộ thượng thư, Quang lộc đại phu, sắc cho Lương quận công Tô Tạo, kiêm Thái uý,Tư nông thiếu khanh Bùi Chi Ẩn dâng ấn ngọc và dây thao cho Cao Tổ. Cao Tổ từ chối, trăm quan dâng biểu khuyên tiến ngôi đến mấy lần, bèn theo ý họ. Tuỳ đến dời về cựu phủ thự, đổi Đại Hưng điện thành Thái Cực điện.</p>
+
+                <tr>
+                    <td>
+                        <details>
+                            <summary style="color: black;">Nguyên văn</summary>
+                             <div style="color: black; background-color: #D4C1A1;;"> 
+                                <p>甲子，高祖即皇帝位於太極殿，命刑部尚書蕭造兼太尉，告於南郊，大赦天下，改隋義寧二年為唐武德元年。官人百姓，賜爵一級。義師所行之處，給復三年。罷郡置州，改太守為刺史。丁卯，宴百官於太極殿，賜帛有差。東都留守官共立隋越王侗為帝。壬申，命相國長史裴寂等修律令。</p>
+                            </div>
+</details>
+                            Giáp tử, Cao Tổ lên ngôi hoàng đế ở Thái Cực điện, lệnh Hình bộ thượng thư Tô Tạo kiêm chức Thái uý, báo tin ở Nam giao, đại xá thiên hạ, đổi năm Nghĩa Ninh thứ hai nhà Tuỳ thành năm đầu Võ Đức nhà Đường. Quan dân bá tánh, mỗi người thăng tước một cấp. Nơi nào nghĩa quân đi qua, đều miễn phú thuế ba năm. Bãi quận đặt châu, đổi Thái thú thành Thứ sử. Đinh mão, đặt yến tiệc đã trăm quan ở Thái cục điện, ban lụa theo thứ bậc. Chư quan lưu thủ Đông đô cùng lập Việt vương Đồng nhà Tuỳ làm đế. Nhâm thân, mệnh Tướng quốc trưởng sử Bùi Tịch tu soạn luật lệnh.
+                    </td>                 
+                  </tr>
+               <tr>
+                    <td>
+                        <details>
+                            <summary style="color: black;">Nguyên văn</summary>
+                            <div style="color: black; background-color: #D4C1A1;">  
+                            六月甲戌，太宗為尚書令，相國府長史裴寂為尚書右僕射，相國府司馬劉文靜為納言，隋民部尚書蕭瑀、相國府司錄竇威並為內史令。廢隋《大業律令》，頒新格。己卯，備法駕，迎皇高祖宣簡公已下神主，祔於太廟。追謚妃竇氏為太穆皇后，陵曰壽安。庚辰，立世子建成為後太子。封太宗為秦王，齊國公元吉為齊王。封宗室蜀國公孝基為永安王，柱國公道玄為淮陽王，長平公叔良為長平王，鄭國公神通為永康王，安吉公神符為襄邑王，柱國德良為長樂王，上開府道素為竟陵王，上柱國博乂為隴西王，奉慈為渤海王。諸州總管加號使持節。癸未，封隋帝為酅國公。薛舉寇涇州，命秦王為西討元帥征之。改封永康王神通為淮安王。壬辰，加秦王雍州牧，餘官如故。辛丑，內史令竇威卒。</div>
+                        </details>
+
+                       <p>Tháng sáu Giáp Tý, phong THái Tông làm Thượng thư lệnh, Tướng quốc phủ trường sử Bùi Tịch làm Thượng thư Hữu bộc xạ; tướng quốc phủ tư mã Lưu Văn Tĩnh làm nạp ngôn, Dân bộ thượng thư Tô nhà Tuỳ là Tiêu Vũ; Tương quốc phủ ty Lục Bảo Uy đều làm Nội sử lệnh. Phế bỏ "Đại Nghiệp luật lệnh", ban luật mới. Kỷ mão, chuẩn bị xa giá, nghênh đón Hoàng Cao Tổ Tuyên giản công trở xuống làm thần chủ, thờ ở Thái miếu. Truy tôn thuỵ hiệu hoàng phi họ Đậu làm Mục hoàng hậu, lăng tên THọ An. Canh thìn, lập thế tử Kiến Thành làm Thái tử. Phong Thái Tông làm Tần Vương; Tề quốc công Nguyên Cát làm Tề vương, phong tông thất Thục quốc công Hiếu cơ làm Vĩnh An vương, Trụ quốc công Đạo Huyền làm Hoài Dương vương, Trường bình công thúc (Lý) Lương làm Trường bình vương; Trịnh quốc công Thần Thông làm Vĩnh Khang vương; An Cát công Thần Phù làm Tương Ấp vương; Trụ quốc Đức Lương làm Trường Dược vương; Thượng Khai phủ Đạo Tố làm Cánh Lăng vương; Thượng trụ quốc Bác Nghệ làm Lũng Tây vương; Phụng Từ làm Bột Hải vương. Tổng quản các châu gia phong tên hiệu thành Sứ trì tiết. Quý mùi, phong Tuỳ đế làm Huề quốc công. Tiết Cử cướp Kính Châu, mệnh Tần vương làm Tây thảo nguyên soái chinh phục hắn. Đổi phong Vĩnh Khang vương Thần Thông làm Hoài An vương. Nhâm thìn, gia phong Tần Vương chức Ung Châu mục, các chức khác như cữ. Tân sửu, Nội sử lệnh Đậu Uy mất.</p>
+                    </td>
+                </tr>
+               <tr>
+                    <td>
+                        <details>
+                            <summary style="color: black;">Nguyên văn</summary>
+                            <div style="color: black; background-color: #D4C1A1;">  
+                            <p>秋七月丙午，刑部尚書蕭造為太子太保。追封皇子玄霸為衛王。西突厥遣使內附。秦王與薛舉大戰於涇州，我師敗績。</p>
+
+<p>八月壬午，薛舉死，其子仁杲復僭稱帝，命秦王為元帥以討之。丁亥，詔曰：「隋太常卿高熲、上柱國賀若弼，並抗節不阿，矯枉無撓；司隸大夫薛道衡、刑部尚書宇文弼、左翊衛將軍董純，並懷忠抱義，以陷極刑：宜從褒飾，以慰泉壤。熲可贈上柱國、郯國公，弼贈上柱國、杞國公，各令有司加謚；道衡贈上開府、臨河縣公，贈上開府、平昌縣公，純贈柱國、狄道縣公。」又詔曰：「隋右驍衛大將軍李金才、左光祿大夫李敏，並鼎族高門，元功世胄，橫受屠殺，朝野稱冤。然李氏將興，天祚有應，冥契深隱，妄肆誅夷。朕受命君臨，志存刷蕩，申冤旌善，無忘寤寐。金才可贈上柱國、申國公，敏可贈柱國、觀國公。又前代酷濫，子孫被流者，並放還鄉里。」涼州賊帥李軌以其地來降，拜涼州總管，封涼王。</p></div>
+                        </details>
+
+                       <p>Thu tháng bảy, bính ngọ, Hình bộ thượng thư Tô Tạo làm Thái tử thái bảo, tru phong hoàng tử Huyền Bá làm Vệ vương. Tây Đột Quyết sai sứ nội phụ. Tần vương cùng Tiết Cử đại chiến ở Kính Châu, quân ta bại trận</p>
+                        
+<p>Tháng tám nhâm ngọ, Tiết Cử chết, con y là Nhân Cảo lại tiếm xưng đế, mệnh Tần vương làm Nguyên soái thảo phạt hắn. Đinh hợi, chiếu rằng: "Thái thường khanh nhà Tuỳ là Cao Quýnh; Thượng trụ quốc Hạ Nhược Bật đều thủ tiết không a dua, uốn nắn sai trái không khuất phục; Tư lệ đại phu Tiết Đạo Hành; Hình bộ thượng thư Vũ Văn Bật; Tả dực Vệ tướng quân Đổng Thuần; đều ôm lòng trung nghĩa, đến nỗi chịu cảnh cực hình, nên tán dương khen thưởng để an ủi dưới cam tuyền. Quýnh đáng tặng Thượng trụ quốc; Trịnh quốc công; Bật tặng Thượng trụ quốc; Kỷ quốc công; lệnh quan hữu tư gia phong thuỵ hiệu mỗi người; Đạo Hằng tặng Thượng khai phủ; Lâm Hà huyện công; tặng Thượng nhàn phủ, Bình Xương huyện công, Thuần tặng Trụ quốc, Địch đạo huyện công." Lại chiếu rằng: "Hữu phiêu vệ đại tướng quân nhà Tuỳ Lý Toàn Tài, Tả Quang lộc đại phu Lý Mẫn, cùng là danhh gia vọng tộc, hậu duệ bậc nguyên huân (công thần), bị ngang ngược đồ sát, tiếng oan khắp triều dã. Thế mà họ Lý vừa hưng, thiên tộ có ứng,thiên cơ ẩn sâu, càn quấy giết hại. Trẫm nhậm mệnh bậc quân chủ, còn muốn rửa sạch, giải oan khuyến thiện, ngơi nghỉ không quên. Kim Tài đáng tặng Thượng trụ quốc, Thân quốc công; Mẫn đáng tặng Trụ quốc, Quán quốc công. Lại triều trước tàn khốc nhũng lạm, con cháu những kẻ bị lưu đày, đều thả về hương lý (quê nhà). Lương châu tướng giặc Lý Quỹ đem đất của mình lại hàng, phong Lương Châu Tổng quản, phong tước Lương vương. "</p>
+                    </td>
+                </tr>
+               <tr>
+                    <td>
+                        <details>
+                            <summary style="color: black;">Nguyên văn</summary>
+                            <div style="color: black; background-color: #D4C1A1;">  
+                            <p>九月乙巳，親錄囚徒，改銀菟符為銅魚符。辛未，追謚隋太上皇為煬帝。宇文化及至魏州，鴆殺秦王浩，僭稱天子，國號許。</p>
+
+<p>冬十月壬申朔，日有蝕之。李密率眾來降。封皇從父弟襄武公琛為襄武王，黃臺公瑗為廬江王。癸巳，詔行傅仁均所造《戊寅歷》。</p>
+
+<p>十一月己酉，以京師穀貴，令四面入關者，車馬牛驢各給課米，充其自食。秦王大破薛仁杲於淺水原，降之，隴右平。乙巳，涼王李軌僭稱天子於涼州。詔頒五十三條格，以約法緩刑。</p>
+
+<p>十二月壬申，加秦王太尉、陜東道大行臺。丁丑，封上柱國李孝常為義安王。庚子，李密反於桃林，行軍總管盛彥師追討斬之。</p></div>
+                        </details>
+<p>Tháng chín Ất Tỵ, thân xét án ngục, đổi thố phù (ấn phù hình con thỏ) bằng bạc thành ngư phù (ấn phù bằng cá) bằng đồng. Tân mùi, truy tặng thuỵ hiệu Thái thượng hoàng nhà Tuỳ là Dạng Đế. Vũ Văn Hoá Cập đến Nguỵ Châu, bỏ độc giết Tần Vương Hạo, tiếm xưng thiên tử, quốc hiệu là Hứa.</p>
+                        
+<p>Tháng mười Nhâm Thân, ngày một, có nhật thực. Lý Mật soái lĩnh quân chúng đến hàng. Phong em họ hoàng thượng là Tương Vũ Công (Lý) Sâm làm Tương Vũ công, Hoàng Đài công Viện làm Lư Giang vương. Quý tỵ, chiếu ban hành "Mậu Dần lịch" do Phó Bác Nhâb soạn</p>
+                        
+<p>Tháng mười một, Kỷ dậu, vì kinh sư thóc đắt, lệnh bốn phương vào Quan Trung, xa mã bò lạc đà đều mang gạo vào, để tự có ăn. Tần vương đại phá Tiết Nhân Cảo ở Thiển Thuỷ Nguyên, bắt hắn hàng, bình Lũng Hữu. Ất Tỵ, Lương vương Lý Quỹ tiếm xưng thiên tử ở Lương Châu. Chiếu ban hành năm mươi ba điều khoản, tinh giản pháp luật, nới lỏng luật hình.</p>
+
+<p>Tháng mười hai Nhâm Thân, gia phong Tần Vương làm Thái uý, Thiểm Đông đạo Đại hành đài. Đinh sửu, gia phong Trụ quốc Lý Hiếu Thường làm Nghĩa An vương. Canh Tý, Lý Mật phản ở Đào Lâm, Hành quân tổng quản Thịnh Sản Sư truy bắt chém hắn.</p>
+                               </td>
+                </tr>
+                    <td>
+                        <details>
+                            <summary style="color: black;">Nguyên văn</summary>
+                            <div style="color: black; background-color: #D4C1A1;"> 
+                            <p><b>武德二年</b></p>
+                            <p>二年春正月乙卯，初令文官遭父母喪者聽去職。黃門侍郎陳叔達兼納言。</p>
+
+<p>二月丙戌，詔天下諸宗人無職任者，不在徭役之限，每州置宗師一人，以相統攝。丁酉，竇建德攻宇文化及於聊城，斬之，傳首突厥。</p>
+
+<p>閏月辛丑，劉武周侵我并州。己酉，李密舊將徐世勣以黎陽之眾及河南十郡降，授黎州總管，封曹國公，賜姓李氏。庚戌，上微行都邑，以察氓俗，即日還宮。甲寅，賊帥硃粲殺我使散騎常侍段確，奔洛陽。</p>
+
+<p>夏四月乙巳，王世充篡越王侗位，僭稱天子，國號鄭。辛亥，李軌為其偽尚書安興貴所執以降，河右平。突厥始畢可汗死。</p>
+
+五月己卯，酅國公薨，追崇為隋帝，謚曰恭。
+
+<p>六月戊戌，令國子學立周公、孔子廟，四時致祭，仍博求其後。癸亥，尚書右僕射裴寂為晉州道行軍總管，以討劉武周。</p>
+
+<p>秋七月壬申，置十二軍，以關內諸府分隸焉。王世充遣其將羅士信侵我穀州，士信率其眾來降。西突厥葉護可汗及高昌並遣使朝貢。</p></div>
+                        </details>            
+            </table>
+
+                        
+                  </section>
+    </main>
+    <footer>CỔ SỬ THƯ CÁC · SƯU TẦM · ĐỐI CHIẾU · KHẢO CỨU</footer>
+
+
+</body>
+</html>
+
+ 
